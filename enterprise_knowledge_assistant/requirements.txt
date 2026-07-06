@@ -1,0 +1,43 @@
+# Core Dependencies
+streamlit==1.31.0
+python-dotenv==1.0.0
+
+# LlamaIndex & RAG
+llama-index==0.10.37
+llama-index-readers-file==0.1.23
+
+# Embeddings & Vector DB
+sentence-transformers>=2.7.0
+chromadb==0.4.22
+
+# torch - must match torchvision
+torch==2.6.0
+torchvision==0.21.0
+
+# BM25 & Search
+rank-bm25==0.2.2
+
+# CrewAI & Agents
+crewai==0.22.5
+
+# Language Models
+google-generativeai==0.4.0
+
+# Document Processing
+pypdf==4.1.0
+python-docx==1.1.0
+unstructured==0.10.30
+
+# Data Processing
+pandas==2.2.1
+numpy==1.26.4
+
+# Database
+sqlalchemy==2.0.27
+
+# Charts & Visualization
+plotly==5.18.0
+altair==5.2.0
+
+# Utils
+typing-extensions==4.9.0

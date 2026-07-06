@@ -1,0 +1,6 @@
+venv/
+arivium_phase2/.env
+enterprise_knowledge_assistant/.env
+enterprise_knowledge_assistant/.env.example
+Enterprise_Knowledge_Assistant_ipynb
+*.ipynb
